@@ -193,7 +193,7 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;background:rgba(255,255,25
 .drv .lv .big{font-family:Anton,Impact,sans-serif;font-size:34px;line-height:1;color:#ffb600;margin-top:12px}
 .note{font-size:13.5px;color:var(--mut);margin-top:12px}
 .duo .lga{width:auto;height:96px;border-radius:12px}
-.bars,.xl{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.bars,.xl{grid-template-columns:repeat(7,minmax(0,1fr))!important}.xl.pz{margin-top:2px;font-size:12px;color:#00bbb4;font-weight:600;white-space:nowrap}@media(max-width:600px){.xl.pz{font-size:9.5px!important;letter-spacing:-.02em}}
 .bar .sh{display:none!important}@media(max-width:600px){.bar .fl{display:none!important}.bar .sh{display:block!important;font-size:13px!important}.bar span small{font-size:10px!important}.bars,.xl{gap:5px!important;padding:0 2px!important}.xl{font-size:11px!important}}
 @media(max-width:900px){.drv{grid-template-columns:1fr}}
 @media(max-width:600px){.bars{height:220px}.duo .lga{height:72px}.hero h1{font-size:clamp(40px,11vw,56px)}}
@@ -307,20 +307,21 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;background:rgba(255,255,25
     <button class="tab" role="tab" data-s="a" aria-selected="false">Agresivo</button>
   </div>
   <div class="drv">
-    <div class="lv"><span class="chip">Pauta</span><h3>Clientas nuevas por anuncios</h3><p>De S/ 500 a S/ 2,500 al mes, con contenido hecho para vender.</p><div class="big" id="d1"></div></div>
+    <div class="lv"><span class="chip">Pauta</span><h3>Clientas nuevas por anuncios</h3><p>De S/ 500 a S/ 4,000 al mes de forma progresiva, con contenido hecho para vender.</p><div class="big" id="d1"></div></div>
     <div class="lv"><span class="chip">Mayoristas</span><h3>Pedidos de provincia</h3><p>Campaña propia para encontrar revendedoras y repetir pedidos.</p><div class="big" id="d2"></div></div>
     <div class="lv"><span class="chip">IA</span><h3>Menos consultas perdidas</h3><p>Respuesta inmediata y seguimiento a quien no compró en el primer mensaje.</p><div class="big" id="d3"></div></div>
   </div>
   <div class="proj">
     <h3 style="font-size:22px">Facturación mensual estimada</h3>
     <div class="bars" id="bars"></div>
-    <div class="xl"><span>Hoy</span><span>Mes 1</span><span>Mes 2</span><span>Mes 3</span><span>Mes 4</span><span>Mes 5</span></div>
-    <div class="lg"><span><i></i>Meta del contrato: duplicar la facturación</span></div>
+    <div class="xl"><span>Hoy</span><span>Mes 1</span><span>Mes 2</span><span>Mes 3</span><span>Mes 4</span><span>Mes 5</span><span>Mes 6</span></div>
+    <div class="xl pz"><span>S/ 500</span><span>S/ 2,000</span><span>S/ 3,000</span><span>S/ 4,000</span><span>S/ 4,000</span><span>S/ 4,000</span><span>S/ 4,000</span></div>
+    <div class="lg"><span><i></i>Meta del contrato: duplicar la facturación</span><span>Debajo de cada mes: inversión en pauta</span></div>
   </div>
   <div class="tot">
-    <div class="kp"><div class="lb">Crecimiento al Mes 5</div><div class="v" id="t1">–</div><div class="s" id="t1s"></div></div>
-    <div class="kp"><div class="lb">Venta extra en el Mes 5</div><div class="v" id="t2">–</div><div class="s">sobre el promedio de hoy</div></div>
-    <div class="kp"><div class="lb">Venta extra en los 5 meses</div><div class="v" id="t3">–</div><div class="s">sumando los cinco meses</div></div>
+    <div class="kp"><div class="lb">Mes en que duplicas</div><div class="v" id="t1">–</div><div class="s" id="t1s"></div></div>
+    <div class="kp"><div class="lb">Facturación en el Mes 6</div><div class="v" id="t2">–</div><div class="s" id="t2s"></div></div>
+    <div class="kp"><div class="lb">Venta extra en los 6 meses</div><div class="v" id="t3">–</div><div class="s">sumando los seis meses</div></div>
   </div>
   <p class="note">Base: S/ 20,000 al mes. Se ajusta con los datos de tu contador antes de firmar.</p>
   <details><summary>Cómo armamos la estimación</summary><div class="det"><ul>
@@ -338,17 +339,17 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;background:rgba(255,255,25
       <h3>Opción A · Mensual</h3>
       <div class="price">S/ 4,000 <small>+ IGV al mes</small></div>
       <span class="no">Sin garantía</span>
-      <ul><li>Mismo sistema y mismo equipo</li><li>5 meses de servicio, pago mes a mes</li><li>Total en 5 meses: S/ 20,000 + IGV</li></ul>
+      <ul><li>Mismo sistema y mismo equipo</li><li>6 meses de servicio, pago mes a mes</li><li>Total en 6 meses: S/ 24,000 + IGV</li></ul>
     </div>
     <div class="op rec"><span class="tag">Recomendada</span><div class="in">
-      <h3>Opción B · Cinco meses con garantía</h3>
+      <h3>Opción B · Seis meses con garantía</h3>
       <div class="price">S/ 20,000 <small>+ IGV, pago cash</small></div>
-      <span class="save">Garantía de devolución del 50%</span>
-      <ul><li>Meta: duplicar tu facturación en un solo mes, por contrato</li><li>Si no llegamos, te devolvemos S/ 10,000 según cláusulas</li><li>Mismo precio total que la opción mensual</li></ul>
+      <span class="save">Ahorras S/ 4,000 · Garantía de devolución del 50%</span>
+      <ul><li>Meta: duplicar tu facturación en un solo mes, por contrato</li><li>Si no llegamos, te devolvemos S/ 10,000 según cláusulas</li><li>6 meses de servicio por el precio de 5</li></ul>
     </div></div>
   </div>
   <div class="bonos">
-    <div class="bn"><span class="bt">Pauta recomendada</span><span class="num">S/ 2,500</span><p>al mes en Meta y TikTok, pagada directo por Addison. <b>Mínimo S/&nbsp;1,500.</b></p></div>
+    <div class="bn"><span class="bt">Pauta progresiva</span><span class="num" style="font-size:clamp(24px,3vw,34px)">S/ 2,000 → 4,000</span><p>al mes en Meta y TikTok, pagada directo por Addison: S/&nbsp;2,000 el Mes 1, S/&nbsp;3,000 el Mes 2 y S/&nbsp;4,000 del Mes 3 al 6. Hoy invierten S/&nbsp;500.</p></div>
     <div class="bn"><span class="bt">Precio de lista</span><span class="num">S/ 8,000</span><p>al mes es el precio regular de este servicio.</p></div>
   </div>
   <div class="strip"><span>Agente de IA: configuración <s>S/ 4,000</s></span><span class="z">S/ 0</span><span>Tokens según volumen de conversaciones, a cargo de Addison</span></div>
@@ -359,12 +360,12 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;background:rgba(255,255,25
   <span class="kick">Cláusulas</span>
   <h2>Reglas claras para los dos</h2>
   <details open><summary>A · Meta y medición</summary><div class="det"><ul class="cl">
-    <li><b>01</b><span>Meta: facturar el doble de la línea de base en un solo mes calendario, sin IGV, dentro de los 5 meses de contrato.</span></li>
+    <li><b>01</b><span>Meta: facturar el doble de la línea de base en un solo mes calendario, sin IGV, dentro de los 6 meses de contrato.</span></li>
     <li><b>02</b><span>Qué cuenta como facturación: toda venta de Addison Dress por mayor o por menor, en tienda, live, WhatsApp o web.</span></li>
     <li><b>02b</b><span>Línea de base: tu facturación promedio de los últimos 6 meses sin contar meses de campaña, validada con los reportes de tu contador antes de firmar.</span></li>
   </ul></div></details>
   <details><summary>B · Tus obligaciones</summary><div class="det"><ul class="cl">
-    <li><b>03</b><span>Inversión en pauta de al menos S/ 1,500 al mes en Meta y TikTok durante los 5 meses y la extensión.</span></li>
+    <li><b>03</b><span>Inversión en pauta según el plan progresivo: S/ 2,000 el Mes 1, S/ 3,000 el Mes 2 y S/ 4,000 del Mes 3 al 6, sin excepciones. Durante la extensión se mantienen S/ 4,000 al mes.</span></li>
     <li><b>04</b><span>Aprobaciones en máximo 24 horas (videos, fotos, estrategias, campañas). 3 incumplimientos en un mes = pierdes el derecho a devolución.</span></li>
     <li><b>05</b><span>Un solo número oficial de WhatsApp, respuesta de tu asesora en menos de 5 minutos a los leads derivados y registro de cada venta por canal.</span></li>
     <li><b>05b</b><span>Disponibilidad de producto, tienda y modelo para la sesión mensual de producción, y acceso a tus cuentas de Meta y TikTok.</span></li>
@@ -386,7 +387,7 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;background:rgba(255,255,25
     <div class="rc"><span class="when">Diciembre</span><h3>Diagnóstico</h3><div class="out">Números claros por canal</div><ul><li>Facturación real con el contador</li><li>Cuánto vende el live y cuánto la tienda</li><li>Revisión de cuentas y contenido</li></ul></div>
     <div class="rc"><span class="when">Enero · Mes 1</span><h3>Armado</h3><div class="out">Número oficial con IA</div><ul><li>Primera sesión de producción</li><li>Catálogo para mayoristas</li><li>Agente de IA en pruebas</li></ul></div>
     <div class="rc"><span class="when">Meses 2 y 3</span><h3>Lanzamiento</h3><div class="out">Dos campañas activas</div><ul><li>Campaña de mayoristas</li><li>Campaña de clienta final</li><li>Reporte semanal de ventas</li></ul></div>
-    <div class="rc"><span class="when">Meses 4 y 5</span><h3>Meta</h3><div class="out">El doble de facturación en un mes</div><ul><li>Más pauta a lo que vende</li><li>Pedidos repetidos de mayoristas</li><li>Plan para Día de la Madre</li></ul></div>
+    <div class="rc"><span class="when">Meses 4 a 6</span><h3>Meta</h3><div class="out">El doble de facturación en un mes</div><ul><li>Más pauta a lo que vende</li><li>Pedidos repetidos de mayoristas</li><li>Plan para Día de la Madre</li></ul></div>
   </div>
   <h3 style="margin-top:36px;font-size:28px">Lo que necesitamos de ustedes esta semana</h3>
   <ol class="chk">
@@ -404,16 +405,16 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;background:rgba(255,255,25
 {
 const $=id=>document.getElementById(id);
 const B=20000,META=2;
-const SC={c:{g:[.10,.25,.45,.65,.85],d:['+40%','+28%','+17%']},m:{g:[.10,.30,.55,.80,1.0],d:['+45%','+35%','+20%']},a:{g:[.15,.40,.70,1.0,1.3],d:['+60%','+45%','+25%']}};
+const SC={c:{g:[.10,.25,.45,.65,.85,1.0],d:['+45%','+35%','+20%']},m:{g:[.15,.35,.60,.85,1.0,1.2],d:['+55%','+40%','+25%']},a:{g:[.20,.50,.80,1.0,1.3,1.6],d:['+75%','+55%','+30%']}};
 const sol=n=>'S/ '+Math.round(n).toLocaleString('en-US');
 let sc='m';
 function render(){
-  const k=SC[sc],vals=[B,...k.g.map(x=>B*(1+x))],top=Math.max(vals[5],B*META)*1.18;
+  const k=SC[sc],vals=[B,...k.g.map(x=>B*(1+x))],top=Math.max(vals[6],B*META)*1.25;
   $('d1').textContent=k.d[0];$('d2').textContent=k.d[1];$('d3').textContent=k.d[2];
   $('bars').innerHTML='<div class="gl" style="bottom:'+(B*META/top*100)+'%"></div>'+vals.map((v,i)=>'<div class="bar'+(i>0&&v>=B*META?' hit':'')+'" data-h="'+(v/top*100)+'" style="height:0"><span><b class="fl">'+sol(v)+'</b><b class="sh">S/ '+(Math.round(v/100)/10)+'k</b><small>'+(i?'+'+Math.round((v/B-1)*100)+'%':'hoy')+'</small></span></div>').join('');
   requestAnimationFrame(()=>requestAnimationFrame(()=>$('bars').querySelectorAll('.bar').forEach(e=>e.style.height=e.dataset.h+'%')));
-  $('t1').textContent='+'+Math.round(k.g[4]*100)+'%';$('t1s').textContent='de '+sol(B)+' a '+sol(vals[5])+' al mes';
-  $('t2').textContent='+'+sol(vals[5]-B);$('t3').textContent='+'+sol(k.g.reduce((a,x)=>a+B*x,0));
+  const hit=k.g.findIndex(x=>x>=1)+1;$('t1').textContent='Mes '+hit;$('t1s').textContent='primer mes con el doble: '+sol(vals[hit]);
+  $('t2').textContent=sol(vals[6]);$('t2s').textContent='+'+Math.round(k.g[5]*100)+'% sobre '+sol(B);$('t3').textContent='+'+sol(k.g.reduce((a,x)=>a+B*x,0));
 }
 document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{sc=t.dataset.s;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',String(x===t)));render()}));
 render();
